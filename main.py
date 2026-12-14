@@ -1,0 +1,13 @@
+factura = {
+    "folio" : "A09FU0DUF90AS",
+    "proveedor" : "Corona",
+    "fecha" : "2026-12-09",
+    "subtotal" : 1000
+}
+factura["pagada"] = False
+def calcular_total(subtotal):
+    iva = subtotal * 0.16
+    return subtotal + iva
+resultado = calcular_total(factura["subtotal"])
+print(resultado)
+print(factura["proveedor"])
