@@ -14,8 +14,10 @@ def leer_factura(ruta):
         "total" : float(raiz.attrib["Total"])
         }
 
-factura = leer_factura("ejemplos/factura1.xml")
-print(calcular_total(factura["subtotal"]) == factura["total"])
-print(f"TOTAL: {calcular_total(factura['subtotal'])}")
-print(f"IVA: {calcular_iva(factura['subtotal'])}")
-print(factura)
+if __name__ == "__main__":
+    factura = leer_factura("ejemplos/factura1.xml")
+    print(factura)
+    print(calcular_total(factura["subtotal"]) == factura["total"])
+    print(f"TOTAL: {calcular_total(factura['subtotal'])}")
+    print(f"IVA: {calcular_iva(factura['subtotal'])}")
+    print(factura)

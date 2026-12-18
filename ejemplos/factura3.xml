@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" Version="4.0" Folio="1003" Fecha="2026-12-09T10:30:00" SubTotal="2000.00" Total="2320.00">
+  <cfdi:Emisor Rfc="AAA010101AAA" Nombre="Distribuidora Victoria SA"/>
+  <cfdi:Receptor Rfc="BBB020202BBB" Nombre="Mi Empresa SA"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto Descripcion="Cajas de refresco" Cantidad="10" ValorUnitario="100.00" Importe="1000.00"/>
+  </cfdi:Conceptos>
+</cfdi:Comprobante>
